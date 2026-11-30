@@ -29,16 +29,16 @@
     "@tsconfig/svelte": "5.0.9",
     "@types/node": "^24.19.2",
     "@types/sortablejs": "1.15.9",
-    "@vitest/coverage-v8": "5.1.0",
+    "@vitest/coverage-v8": "5.1.1",
     "esbuild": "0.28.2",
     "esbuild-svelte": "0.9.5",
-    "fast-check": "4.10.2",
+    "fast-check": "4.11.0",
     "lefthook": "2.2.2",
     "obsidian": "1.14.4",
     "svelte": "5.57.3",
     "svelte-check": "4.7.8",
     "typescript": "6.0.3",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
